@@ -1,0 +1,6 @@
+READ ME!! 
+
+This is just an warning system for viruses and attacks, not everything is malicious
+So don't blame me if you don't read this
+
+Other than that this is okay and there is an tutorial.
