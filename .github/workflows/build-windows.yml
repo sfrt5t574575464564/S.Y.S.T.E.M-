@@ -48,6 +48,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: S.Y.S.T.E.M-Windows-exe
-          path: SYSTEM/dist/S.Y.S.T.E.M.exe
+          path: dist/S.Y.S.T.E.M.exe
           if-no-files-found: error
           retention-days: 14
