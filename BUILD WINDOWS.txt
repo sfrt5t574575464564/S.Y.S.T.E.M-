@@ -1,0 +1,21 @@
+S.Y.S.T.E.M — Windows build
+
+EASIEST METHOD (GitHub Actions; no Python needed on your own PC):
+1. Upload/push this folder to your GitHub repository, including .github/workflows/build-windows.yml.
+2. Open the repository on GitHub.
+3. Select the Actions tab.
+4. Select "Build S.Y.S.T.E.M for Windows".
+5. Click "Run workflow".
+6. When it finishes, open the completed run and download the "S.Y.S.T.E.M-Windows" artifact.
+7. Extract the artifact ZIP and run S.Y.S.T.E.M.exe.
+
+LOCAL BUILD:
+- Requires Windows and Python 3.12.
+- Run make_app.bat.
+- The executable will be in dist\S.Y.S.T.E.M.exe.
+
+IMPORTANT:
+- The executable is built for Windows. GitHub Actions builds it on a Windows runner.
+- Users do not need Python to run the compiled executable.
+- The app's AI chat still requires Ollama and the gemma3:4b model. The app may offer to install Ollama; that separate installation can request permission.
+- This build workflow packages the Qt WebEngine browser components used by the Browser tab.
